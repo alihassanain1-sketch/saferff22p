@@ -1,5 +1,4 @@
 
-import { CarrierData, User, InsurancePolicy, BasicScore, OosRate } from '../types';
 
 // === HELPER FUNCTIONS ===
 const cleanText = (text: string | null | undefined): string => {
